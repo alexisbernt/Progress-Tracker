@@ -3,9 +3,9 @@
 
 | Day | Goals |
 |---|---|
-| **Monday** | - [Y] Content Goal <br> - [N] Look Good, Feel Good <br> - [Y] Podcast Edits <br> - [Y] Networking Event |
-| **Tuesday** | - [Y] Content Goal <br> - [Y] Look Good, Feel Good <br> - [Y] Write December Newsletter <br> - [N] CISA Studying|
-| **Wednesday** | - [Y] Content Goal <br> - [Y] Look Good, Feel Good <br> - [Y] Send out Newsletter <br> - [Y] Agent Edits for RSM |
-| **Thursday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] 15 Minutes of Math|
-| **Friday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] Post TheraText Video #1 <br> - [] Post TheraText Video #2|
+| **Monday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] Podcast Edits <br> - [] Buckle Research & Interview |
+| **Tuesday** | - [] Content Goal  <br> - [] Creative Write Book <br> - [] CISA Studying|
+| **Wednesday** | - [] Content Goal <br> - [] 15 Minutes of Math <br> - [Y] Send out Newsletter <br> - [Y] Agent Edits for RSM |
+| **Thursday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] 15 Minutes of Math
+| **Friday** | - [] <br> Off Day - Enjoy :) |
 
