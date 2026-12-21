@@ -3,7 +3,7 @@
 
 | Day | Goals |
 |---|---|
-| **Monday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] Podcast Edits <br> - [] Research & Interview |
+| **Monday** | - [] Content Goal <br> - [X] Look Good, Feel Good <br> - [] Podcast Edits <br> - [X] Research|
 | **Tuesday** | - [] Content Goal  <br> - [] Creative Write Book <br> - [] Agent Edits for RSM |
 | **Wednesday** | - [] Content Goal <br> - [] 15 Minutes of Math <br> - [] CISA Study |
 | **Thursday** | - [] Content Goal <br> - [] Look Good, Feel Good <br> - [] 15 Minutes of Math
